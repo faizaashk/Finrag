@@ -1,0 +1,9 @@
+# Light install for running the tests (no PyTorch / LLM SDKs needed)
+pytest
+pymupdf
+pdfplumber
+chromadb
+streamlit>=1.30
+pandas
+numpy
+python-dotenv

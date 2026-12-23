@@ -1,0 +1,10 @@
+pymupdf
+pdfplumber
+chromadb
+sentence-transformers
+streamlit>=1.30
+pandas
+numpy
+python-dotenv
+groq
+google-genai

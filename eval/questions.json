@@ -1,0 +1,835 @@
+[
+ {
+  "id": "t01",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was goodwill as at 31 March 2026?",
+  "context": [
+   "9,108"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "9,108"
+  ]
+ },
+ {
+  "id": "t02",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was total assets as at 31 March 2026?",
+  "context": [
+   "1,82,372"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "1,82,372"
+  ]
+ },
+ {
+  "id": "t03",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was total equity as at 31 March 2026?",
+  "context": [
+   "1,08,478"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "1,08,478"
+  ]
+ },
+ {
+  "id": "t04",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What were trade payables as at 31 March 2025?",
+  "context": [
+   "13,909"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "13,909"
+  ]
+ },
+ {
+  "id": "t05",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What were cash and cash equivalents as at 31 March 2026?",
+  "context": [
+   "6,417"
+  ],
+  "pages": [
+   166,
+   173
+  ],
+  "answer": [
+   "6,417"
+  ]
+ },
+ {
+  "id": "t06",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What were the non-current lease liabilities as at 31 March 2026?",
+  "context": [
+   "9,453"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "9,453"
+  ]
+ },
+ {
+  "id": "t07",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What were income tax liabilities (net) as at 31 March 2026?",
+  "context": [
+   "14,751"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "14,751"
+  ]
+ },
+ {
+  "id": "t08",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was share capital as at 31 March 2026?",
+  "context": [
+   "362"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "362"
+  ]
+ },
+ {
+  "id": "t09",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What were total current liabilities as at 31 March 2026?",
+  "context": [
+   "60,914"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "60,914"
+  ]
+ },
+ {
+  "id": "t10",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was revenue from operations for the year ended March 31, 2026?",
+  "context": [
+   "2,67,021"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "2,67,021"
+  ]
+ },
+ {
+  "id": "t11",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was the profit for the year ended March 31, 2026?",
+  "context": [
+   "49,454"
+  ],
+  "pages": [
+   167,
+   172
+  ],
+  "answer": [
+   "49,454"
+  ]
+ },
+ {
+  "id": "t12",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What were employee benefit expenses for the year ended March 31, 2026?",
+  "context": [
+   "1,54,994"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "1,54,994"
+  ]
+ },
+ {
+  "id": "t13",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was basic and diluted earnings per equity share for the year ended March 31, 2026?",
+  "context": [
+   "136.01"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "136.01"
+  ]
+ },
+ {
+  "id": "t14",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was the total tax expense for the year ended March 31, 2026?",
+  "context": [
+   "16,033"
+  ],
+  "pages": [
+   167,
+   172
+  ],
+  "answer": [
+   "16,033"
+  ]
+ },
+ {
+  "id": "t15",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was depreciation and amortisation expense for the year ended March 31, 2026?",
+  "context": [
+   "5,560"
+  ],
+  "pages": [
+   167,
+   172
+  ],
+  "answer": [
+   "5,560"
+  ]
+ },
+ {
+  "id": "t16",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was the exceptional item for the statutory impact of new Labour Codes in FY2026?",
+  "context": [
+   "2,128"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "2,128"
+  ]
+ },
+ {
+  "id": "t17",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What were re-structuring expenses in the year ended March 31, 2026?",
+  "context": [
+   "1,388"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "1,388"
+  ]
+ },
+ {
+  "id": "t18",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What were other expenses for the year ended March 31, 2025?",
+  "context": [
+   "30,481"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "30,481"
+  ]
+ },
+ {
+  "id": "t19",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was profit before tax for the year ended March 31, 2026?",
+  "context": [
+   "65,487"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "65,487"
+  ]
+ },
+ {
+  "id": "t20",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was the net change in cash and cash equivalents in the year ended March 31, 2026?",
+  "context": [
+   "2,884"
+  ],
+  "pages": [
+   173
+  ],
+  "answer": [
+   "2,884"
+  ]
+ },
+ {
+  "id": "t21",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What were cash and cash equivalents at the beginning of the year ended March 31, 2026?",
+  "context": [
+   "8,342"
+  ],
+  "pages": [
+   173
+  ],
+  "answer": [
+   "8,342"
+  ]
+ },
+ {
+  "id": "t22",
+  "doc": "tcs",
+  "type": "table",
+  "question": "What was the balance in deposit accounts within cash and cash equivalents at March 31, 2026?",
+  "context": [
+   "3,217"
+  ],
+  "pages": [
+   173
+  ],
+  "answer": [
+   "3,217"
+  ]
+ },
+ {
+  "id": "t23",
+  "doc": "tcs",
+  "type": "compute",
+  "question": "By how much did revenue from operations increase from FY2025 to FY2026?",
+  "context": [
+   "2,67,021",
+   "2,55,324"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "11,697"
+  ]
+ },
+ {
+  "id": "t24",
+  "doc": "tcs",
+  "type": "compute",
+  "question": "By how much did total assets increase between 31 March 2025 and 31 March 2026?",
+  "context": [
+   "1,82,372",
+   "1,59,629"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "22,743"
+  ]
+ },
+ {
+  "id": "t25",
+  "doc": "tcs",
+  "type": "text",
+  "question": "Which audit firm signed the independent auditor's report?",
+  "context": [
+   "B S R & Co. LLP"
+  ],
+  "pages": [
+   162,
+   163,
+   165,
+   166,
+   167,
+   171,
+   173
+  ],
+  "answer": [
+   "B S R"
+  ]
+ },
+ {
+  "id": "t26",
+  "doc": "tcs",
+  "type": "text",
+  "question": "What is the ICAI membership number of the audit partner?",
+  "context": [
+   "105149"
+  ],
+  "pages": [
+   162,
+   163,
+   165,
+   166,
+   167,
+   171,
+   173
+  ],
+  "answer": [
+   "105149"
+  ]
+ },
+ {
+  "id": "t27",
+  "doc": "tcs",
+  "type": "text",
+  "question": "What is the firm registration number of the statutory auditor?",
+  "context": [
+   "101248W/W-100022"
+  ],
+  "pages": [
+   162,
+   163,
+   165,
+   166,
+   167,
+   171,
+   173
+  ],
+  "answer": [
+   "101248W/W-100022"
+  ]
+ },
+ {
+  "id": "t28",
+  "doc": "tcs",
+  "type": "text",
+  "question": "How does the Group estimate the value in use when testing goodwill for impairment?",
+  "context": [
+   "value-in-use of the cash generating units"
+  ],
+  "pages": [
+   175
+  ],
+  "answer": [
+   "cash generating unit"
+  ]
+ },
+ {
+  "id": "n01",
+  "doc": "northstar",
+  "type": "table",
+  "question": "What was FY2025 revenue and how much did it grow compared with FY2024?",
+  "context": [
+   "1,140"
+  ],
+  "pages": [
+   2,
+   3
+  ],
+  "answer": [
+   "1,140",
+   "18.1"
+  ]
+ },
+ {
+  "id": "n02",
+  "doc": "northstar",
+  "type": "table",
+  "question": "What was the net profit margin in FY2025?",
+  "context": [
+   "13.0%"
+  ],
+  "pages": [
+   2
+  ],
+  "answer": [
+   "13.0"
+  ]
+ },
+ {
+  "id": "n03",
+  "doc": "northstar",
+  "type": "text",
+  "question": "Which business segment contributed the largest share of FY2025 revenue?",
+  "context": [
+   "Consumer products"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": [
+   "Consumer products"
+  ]
+ },
+ {
+  "id": "n04",
+  "doc": "northstar",
+  "type": "table",
+  "question": "How much cash and cash equivalents did the company report at FY2025 year-end?",
+  "context": [
+   "245"
+  ],
+  "pages": [
+   4,
+   5
+  ],
+  "answer": [
+   "245"
+  ]
+ },
+ {
+  "id": "n05",
+  "doc": "northstar",
+  "type": "table",
+  "question": "What was net cash from operating activities in FY2025?",
+  "context": [
+   "192"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": [
+   "192"
+  ]
+ },
+ {
+  "id": "n06",
+  "doc": "northstar",
+  "type": "compute",
+  "question": "How much did employee benefit expenses increase from FY2024 to FY2025?",
+  "context": [
+   "165",
+   "190"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": [
+   "25"
+  ]
+ },
+ {
+  "id": "n07",
+  "doc": "northstar",
+  "type": "table",
+  "question": "What were total liabilities and shareholders' equity in FY2025?",
+  "context": [
+   "2,010"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": [
+   "2,010"
+  ]
+ },
+ {
+  "id": "n08",
+  "doc": "northstar",
+  "type": "figure",
+  "question": "What percent of revenue came from digital solutions?",
+  "context": [
+   "18%"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": [
+   "18"
+  ]
+ },
+ {
+  "id": "n09",
+  "doc": "northstar",
+  "type": "table",
+  "question": "What was total assets in FY2024?",
+  "context": [
+   "1,760"
+  ],
+  "pages": [
+   2,
+   4
+  ],
+  "answer": [
+   "1,760"
+  ]
+ },
+ {
+  "id": "n10",
+  "doc": "northstar",
+  "type": "table",
+  "question": "What was profit before tax in FY2025?",
+  "context": [
+   "226"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": [
+   "226"
+  ]
+ },
+ {
+  "id": "p01",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "What were TCS's total sales for fiscal 2026?",
+  "context": [
+   "2,67,021"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "2,67,021"
+  ]
+ },
+ {
+  "id": "p02",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "How much did the company spend on its staff in the latest financial year?",
+  "context": [
+   "1,54,994"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "1,54,994"
+  ]
+ },
+ {
+  "id": "p03",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "What was the bottom-line profit for FY26?",
+  "context": [
+   "49,454"
+  ],
+  "pages": [
+   167,
+   172
+  ],
+  "answer": [
+   "49,454"
+  ]
+ },
+ {
+  "id": "p04",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "How large was the balance sheet at the end of March 2026?",
+  "context": [
+   "1,82,372"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "1,82,372"
+  ]
+ },
+ {
+  "id": "p05",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "What value of acquisition-related goodwill was on the books in 2026?",
+  "context": [
+   "9,108"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "9,108"
+  ]
+ },
+ {
+  "id": "p06",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "How much did shareholders earn per share in fiscal 2026?",
+  "context": [
+   "136.01"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "136.01"
+  ]
+ },
+ {
+  "id": "p07",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "How much tax did the company charge to its income in 2026?",
+  "context": [
+   "16,033"
+  ],
+  "pages": [
+   167,
+   172
+  ],
+  "answer": [
+   "16,033"
+  ]
+ },
+ {
+  "id": "p08",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "What did the company write off for wear and tear and amortisation in FY26?",
+  "context": [
+   "5,560"
+  ],
+  "pages": [
+   167,
+   172
+  ],
+  "answer": [
+   "5,560"
+  ]
+ },
+ {
+  "id": "p09",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "How much did the company owe suppliers at the end of March 2025?",
+  "context": [
+   "13,909"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "13,909"
+  ]
+ },
+ {
+  "id": "p10",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "How much did the company's cash holdings fall during the year?",
+  "context": [
+   "2,884"
+  ],
+  "pages": [
+   173
+  ],
+  "answer": [
+   "2,884"
+  ]
+ },
+ {
+  "id": "p11",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "Who audits the company's accounts?",
+  "context": [
+   "B S R & Co. LLP"
+  ],
+  "pages": [
+   162,
+   163,
+   165,
+   166,
+   167,
+   171,
+   173
+  ],
+  "answer": [
+   "B S R"
+  ]
+ },
+ {
+  "id": "p12",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "How big were the one-off costs from the new labour laws?",
+  "context": [
+   "2,128"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "2,128"
+  ]
+ },
+ {
+  "id": "p13",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "How much did lease obligations due after more than a year come to in 2026?",
+  "context": [
+   "9,453"
+  ],
+  "pages": [
+   166
+  ],
+  "answer": [
+   "9,453"
+  ]
+ },
+ {
+  "id": "p14",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "What did the company earn before paying tax in the latest year?",
+  "context": [
+   "65,487"
+  ],
+  "pages": [
+   167
+  ],
+  "answer": [
+   "65,487"
+  ]
+ },
+ {
+  "id": "p15",
+  "doc": "tcs",
+  "type": "paraphrase",
+  "question": "How much money was the company holding in bank deposits at year end?",
+  "context": [
+   "3,217"
+  ],
+  "pages": [
+   173
+  ],
+  "answer": [
+   "3,217"
+  ]
+ }
+]
